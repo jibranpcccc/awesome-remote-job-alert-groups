@@ -28,6 +28,7 @@ Official Search & Verification Portal: **[https://jobalertgroups.com/](https://j
 * **[Worldwide Remote Jobs Directory](https://jobalertgroups.com/country/global/)** — Cross-border, timezone-flexible, asynchronous engineering and product roles vetted for zero upfront fees.
 * **[Remote OK Official Alerts](https://jobalertgroups.com/group/remote-jobs-by-remote-ok-telegram/)** — Curated broadcast channel syndicating verified remote tech vacancies directly from verified employers.
 * **[Remote Tech Jobs Hub](https://jobalertgroups.com/group/remote-tech-jobs-telegram/)** — Daily alerts covering backend, frontend, full-stack, DevOps, and cloud architecture positions.
+* **[High-Paying Remote Jobs · HumanInput](https://discord.gg/gpUFE98Bvp)** — Free, curated remote AI-training and expert roles from Mercor, Turing, micro1 and others, with country channels, daily job drops, and no fees.
 
 ---
 
